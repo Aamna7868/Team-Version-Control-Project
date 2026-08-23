@@ -1,0 +1,3 @@
+Course Module
+
+This module manages course creation, course details, and course enrollment.
